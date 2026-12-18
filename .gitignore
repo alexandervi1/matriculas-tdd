@@ -1,0 +1,7 @@
+.venv/
+.venv-1/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+Doc1.docx
