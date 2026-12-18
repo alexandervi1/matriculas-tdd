@@ -11,6 +11,7 @@ class CalculadoraMatricula:
     def obtener_descuento(self, promedio):
         if promedio >= 9:
             return 0.20
+        
         if promedio >= 8:
             return 0.10
         return 0
